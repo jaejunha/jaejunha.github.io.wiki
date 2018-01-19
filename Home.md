@@ -1,6 +1,8 @@
-Welcome to the TIL wiki!<br>
+Welcome to my TIL wiki!<br>
+<br>
+MCNL<br>
+- Seminar<br>
+  - **(yet)[2018.01.12](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.12.md)**<br>
 
-Seminar
-- [2018.01.12](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.12.md)
-
-[SDN](https://github.com/jaejunha/TIL/blob/master/MCNL/SDN.md)
+- Daily<br>
+  - **(yet)[2018.01.19](https://github.com/jaejunha/TIL/blob/master/MCNL/daily/2018.01.19.md)**<br>
