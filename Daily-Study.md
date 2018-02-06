@@ -1,5 +1,3 @@
-Welcome to my TIL wiki!  
-  
 English  
 - [English](https://github.com/jaejunha/TIL/blob/master/English/README.md)  
 
