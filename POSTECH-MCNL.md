@@ -4,6 +4,7 @@
   - **(yet)[2018.01.12](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.12.md)**  
   
 - Daily  
+  - **[2018.02.06](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.06.md)**  
   - **[2018.02.05](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.05.md)**  
   - **[2018.01.31](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.01.31.md)**  
   - **[2018.01.30](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.01.30.md)**  
