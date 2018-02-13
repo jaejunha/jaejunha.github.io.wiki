@@ -1,2 +1,3 @@
-[![Home Page](https://github.com/jaejunha/TIL/blob/master/static/homePage.png?raw=true)](http://dreamline91.xyz)  
-[![Git Hub](https://github.com/jaejunha/TIL/blob/master/static/gitHub.png?raw=true)](https://github.com/jaejunha)
+**LINK**  
+[Home Page](http://dreamline91.xyz)  
+[Git Hub](https://github.com/jaejunha)
