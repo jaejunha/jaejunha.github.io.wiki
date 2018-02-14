@@ -1,9 +1,17 @@
 - Seminar  
+  - **(yet)[2018.02.13](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.02.13.md)**  
   - **(yet)[2018.01.31](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.31.md)**  
   - **(yet)[2018.01.29](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.29.md)**  
-  - **(yet)[2018.01.12](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.12.md)**  
+  - **[2018.01.12](https://github.com/jaejunha/TIL/blob/master/MCNL/seminar/2018.01.12.md)**  
   
 - Daily  
+  - **[2018.02.13](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.13.md)**  
+  - **[2018.02.12](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.12.md)**  
+  - **[2018.02.11](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.11.md)**  
+  - **[2018.02.10](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.10.md)**  
+  - **[2018.02.09](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.09.md)**  
+  - **[2018.02.08](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.08.md)**  
+  - **[2018.02.07](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.07.md)**  
   - **[2018.02.06](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.06.md)**  
   - **[2018.02.05](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.02.05.md)**  
   - **[2018.01.31](https://github.com/jaejunha/TIL/blob/master/MCNL%20log/Daily/2018.01.31.md)**  
